@@ -1,1 +1,1 @@
-vedastro @ git+https://github.com/VedAstro/VedAstro.Python.git@e2b649cc8f3402c50441cd300a4cc1a7472cee03
+vedastro==1.23.36

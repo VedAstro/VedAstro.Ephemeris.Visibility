@@ -1,7 +1,7 @@
 .venv/
 __pycache__/
 node_modules/
-package-lock.json
 .sdk-java/
 .sdk-php/
 .dart_tool/
+pubspec.lock
