@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "dependencies": {
+    "vedastro": "git+https://github.com/VedAstro/VedAstro.NodeJS.git#10f4fefeb00108f6dcddc3e2c7413e84b0e07a7f"
+  }
+}

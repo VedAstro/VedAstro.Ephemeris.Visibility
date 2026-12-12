@@ -1,0 +1,57 @@
+{
+  "method": "EphemerisVisibility",
+  "scenarios": {
+    "jupiter-at-midnight": {
+      "question": "Could I see Jupiter from this location at midnight?",
+      "read": "Check aboveHorizon first. When above the horizon, inspect visible and the magnitude limit.",
+      "show": [
+        "object",
+        "aboveHorizon",
+        "visible",
+        "altitudeDegrees",
+        "limitingMagnitude"
+      ],
+      "parameters": {
+        "time": "2000-01-01T00:00:00Z",
+        "objectName": "Jupiter",
+        "latitude": 0,
+        "longitude": 0,
+        "operation": "Limit",
+        "eventType": "MorningFirst"
+      }
+    },
+    "jupiter-later": {
+      "question": "Does waiting two hours change the result?",
+      "read": "Compare aboveHorizon with the midnight run. When Jupiter is below the horizon, the response omits altitude and visibility.",
+      "show": [
+        "object",
+        "aboveHorizon"
+      ],
+      "parameters": {
+        "time": "2000-01-01T02:00:00Z",
+        "objectName": "Jupiter",
+        "latitude": 0,
+        "longitude": 0,
+        "operation": "Limit",
+        "eventType": "MorningFirst"
+      }
+    },
+    "venus-morning-return": {
+      "question": "When is the next morning appearance of Venus at this site?",
+      "read": "Read event for the predicted date and any visibility details returned.",
+      "show": [
+        "object",
+        "operation",
+        "event"
+      ],
+      "parameters": {
+        "time": "2000-01-01T00:00:00Z",
+        "objectName": "Venus",
+        "latitude": 0,
+        "longitude": 0,
+        "operation": "Next",
+        "eventType": "MorningFirst"
+      }
+    }
+  }
+}
