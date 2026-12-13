@@ -9,7 +9,8 @@
         "aboveHorizon",
         "visible",
         "altitudeDegrees",
-        "limitingMagnitude"
+        "limitingMagnitude",
+        "visualMagnitude"
       ],
       "parameters": {
         "time": "2000-01-01T00:00:00Z",
@@ -51,6 +52,40 @@
         "longitude": 0,
         "operation": "Next",
         "eventType": "MorningFirst"
+      }
+    },
+    "jupiter-an-hour-earlier": {
+      "question": "Was Jupiter higher before midnight at this site?",
+      "read": "Compare altitude with the midnight estimate if Jupiter is above the horizon.",
+      "show": [
+        "object",
+        "aboveHorizon",
+        "altitudeDegrees"
+      ],
+      "parameters": {
+        "time": "1999-12-31T23:00:00Z",
+        "objectName": "Jupiter",
+        "latitude": 0,
+        "longitude": 0,
+        "operation": "Limit",
+        "eventType": "MorningFirst"
+      }
+    },
+    "venus-evening-return": {
+      "question": "When did Venus first become visible in the evening after the chosen date?",
+      "read": "Read the predicted event time for this location.",
+      "show": [
+        "object",
+        "operation",
+        "event"
+      ],
+      "parameters": {
+        "time": "2000-01-01T00:00:00Z",
+        "objectName": "Venus",
+        "latitude": 0,
+        "longitude": 0,
+        "operation": "Next",
+        "eventType": "EveningFirst"
       }
     }
   }
