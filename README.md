@@ -6,6 +6,16 @@ Check if a planet is above the horizon or bright enough to see. Estimate morning
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Heliacal-Rising-Planet-Visibility-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## When does a planet emerge from the solar glare?
+
+A heliacal rising is a body’s first visible appearance in the morning sky after a period hidden in sunlight. A planet can already be above the horizon while twilight still overwhelms it. A visibility calculation estimates whether its brightness clears the modeled detection threshold. [Swiss Ephemeris heliacal event and visibility model](https://www.astro.com/swisseph/swephprg.htm#heliacal-risings-etc.-swe_heliacal_ut).
+
+### Choosing a morning to observe
+
+For a supported planet, search for the next heliacal rising at your site. To investigate a particular morning, evaluate the limiting magnitude at the intended observing time and compare it with the planet’s magnitude. The prediction depends on observing conditions, so use it as a planning estimate.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
